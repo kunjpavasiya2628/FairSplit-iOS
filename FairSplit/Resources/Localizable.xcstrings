@@ -1,0 +1,685 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    "%" : {
+
+    },
+    "%@ / %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ / %2$@"
+          }
+        }
+      }
+    },
+    "%@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ • %lld%%" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ • %2$lld%%"
+          }
+        }
+      }
+    },
+    "%@ App Lock" : {
+
+    },
+    "%@ attached" : {
+
+    },
+    "%@ owes" : {
+
+    },
+    "%@ owes %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ owes %2$@"
+          }
+        }
+      }
+    },
+    "%@ owes you" : {
+
+    },
+    "%@ owes you %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ owes you %2$@"
+          }
+        }
+      }
+    },
+    "%@ paid" : {
+
+    },
+    "%@: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "%lld expenses" : {
+
+    },
+    "%lld members •" : {
+
+    },
+    "%lld roommates • %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld roommates • %2$@"
+          }
+        }
+      }
+    },
+    "%lld split" : {
+
+    },
+    "%lldx" : {
+
+    },
+    "%lldx • %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lldx • %2$@"
+          }
+        }
+      }
+    },
+    "↓ 8%% vs prev %@" : {
+
+    },
+    "+%lld" : {
+
+    },
+    "€" : {
+
+    },
+    "0.00" : {
+
+    },
+    "25" : {
+
+    },
+    "100% Free • All Features Unlocked" : {
+
+    },
+    "100% Free • All Pro Unlocked" : {
+
+    },
+    "Account" : {
+
+    },
+    "Activity" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktivität"
+          }
+        }
+      }
+    },
+    "Add" : {
+
+    },
+    "Add a comment..." : {
+
+    },
+    "Add Adjustment" : {
+
+    },
+    "Add Expense" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgabe hinzufügen"
+          }
+        }
+      }
+    },
+    "Add Friend" : {
+
+    },
+    "Add Friends" : {
+
+    },
+    "Add Friends via Link or QR" : {
+
+    },
+    "Add Item" : {
+
+    },
+    "Add Item Manually" : {
+
+    },
+    "Add notes (e.g. paid at REWE Mitte)" : {
+
+    },
+    "Add Roommate / Friend" : {
+
+    },
+    "Add SEPA / PayPal.Me now" : {
+
+    },
+    "All historical analytics (3M, 6M, 1Y, All Time) are 100% free — no paywall." : {
+
+    },
+    "All settled up!" : {
+
+    },
+    "Already have an account?" : {
+
+    },
+    "Amount" : {
+
+    },
+    "Amount (€) e.g. 3.50" : {
+
+    },
+    "Analytics" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auswertung"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+
+    },
+    "Apple" : {
+
+    },
+    "Apply" : {
+
+    },
+    "Back" : {
+
+    },
+    "Balanced" : {
+
+    },
+    "By Category" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Check math" : {
+
+    },
+    "Cloud Sync (Supabase)" : {
+
+    },
+    "Comments" : {
+
+    },
+    "Continue with Google" : {
+
+    },
+    "Copied ✓" : {
+
+    },
+    "Copy" : {
+
+    },
+    "Create" : {
+
+    },
+    "Create Free Account" : {
+
+    },
+    "Create your account" : {
+
+    },
+    "Currency" : {
+
+    },
+    "Dark Mode" : {
+
+    },
+    "Delete Expense" : {
+
+    },
+    "Don't have an account?" : {
+
+    },
+    "Done" : {
+
+    },
+    "e.g. WG Berlin, Lisbon Trip" : {
+
+    },
+    "Email (optional)" : {
+
+    },
+    "Email address" : {
+
+    },
+    "Email Magic Link" : {
+
+    },
+    "EU Frankfurt Servers • GDPR Safe • Face ID" : {
+
+    },
+    "EUR" : {
+
+    },
+    "Expense Date" : {
+
+    },
+    "Expense Details" : {
+
+    },
+    "Expenses & Reminders" : {
+
+    },
+    "Export CSV" : {
+
+    },
+    "Export CSV (Excel / Numbers)" : {
+
+    },
+    "Export CSV/PDF" : {
+
+    },
+    "Export JSON (Full GDPR Backup)" : {
+
+    },
+    "Export PDF Report" : {
+
+    },
+    "FairSplit" : {
+
+    },
+    "FairSplit Locked" : {
+
+    },
+    "for %@" : {
+
+    },
+    "Forgot password?" : {
+
+    },
+    "Friends" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freunde"
+          }
+        }
+      }
+    },
+    "Friends owe you" : {
+
+    },
+    "From" : {
+
+    },
+    "Full amount" : {
+
+    },
+    "Full name" : {
+
+    },
+    "G" : {
+
+    },
+    "GiroCode SEPA QR" : {
+
+    },
+    "Google" : {
+
+    },
+    "Group Info" : {
+
+    },
+    "Groups" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gruppen"
+          }
+        }
+      }
+    },
+    "I agree to Privacy Policy (GDPR compliant) & Terms" : {
+
+    },
+    "IBAN (e.g. DE89 3704 ...)" : {
+
+    },
+    "IBAN: %@" : {
+
+    },
+    "If they haven't installed FairSplit yet, they'll be added as a ghost member and auto-claimed when they sign up via your invite link." : {
+
+    },
+    "Instant GiroCode QR settle-up in Germany" : {
+
+    },
+    "Invite Code: %@" : {
+
+    },
+    "Invited" : {
+
+    },
+    "Item name (e.g. Apples)" : {
+
+    },
+    "Itemize Receipt" : {
+
+    },
+    "Konto erstellen" : {
+
+    },
+    "Kostenloses Konto erstellen" : {
+
+    },
+    "Light Mode" : {
+
+    },
+    "Link sent! Check your inbox." : {
+
+    },
+    "Log In" : {
+
+    },
+    "Mark as Settled" : {
+
+    },
+    "Month" : {
+
+    },
+    "Monthly Spending (%@)" : {
+
+    },
+    "Multiple payers?" : {
+
+    },
+    "New" : {
+
+    },
+    "New Group" : {
+
+    },
+    "No groups match this filter" : {
+
+    },
+    "Nobody owes anything in this group." : {
+
+    },
+    "OCR Extracted • %lld items" : {
+
+    },
+    "Open paypal.me/%@/%@EUR" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Open paypal.me/%1$@/%2$@EUR"
+          }
+        }
+      }
+    },
+    "Open Sparkasse, N26, DKB, ING or Commerzbank and scan to pre-fill the transfer." : {
+
+    },
+    "or continue with" : {
+
+    },
+    "Overall you are owed %@" : {
+
+    },
+    "Overall you owe %@" : {
+
+    },
+    "Overall, you are owed" : {
+
+    },
+    "Overall, you owe" : {
+
+    },
+    "Owed to you: %@" : {
+
+    },
+    "owes you" : {
+
+    },
+    "Paid by" : {
+
+    },
+    "Password" : {
+
+    },
+    "PayPal.Me username (optional)" : {
+
+    },
+    "Push Notifications" : {
+
+    },
+    "QR" : {
+
+    },
+    "Receipt Total: %@" : {
+
+    },
+    "Record Payment" : {
+
+    },
+    "Reduced from %lld transfers down to %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Reduced from %1$lld transfers down to %2$lld"
+          }
+        }
+      }
+    },
+    "Restore Expense" : {
+
+    },
+    "REWE" : {
+
+    },
+    "REWE Markt Berlin • Dec 21" : {
+
+    },
+    "REWE Supermarket" : {
+
+    },
+    "Save" : {
+
+    },
+    "Save %@ Split" : {
+
+    },
+    "Scan GiroCode QR (Sparkasse / N26 / DKB / ING)" : {
+
+    },
+    "Scanning with Apple Vision..." : {
+
+    },
+    "Search groups..." : {
+
+    },
+    "Send Reminder" : {
+
+    },
+    "Settle" : {
+
+    },
+    "Settle up" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgleichen"
+          }
+        }
+      }
+    },
+    "Settle Up & Balances" : {
+
+    },
+    "settled up" : {
+
+    },
+    "Share" : {
+
+    },
+    "Share Invite Link" : {
+
+    },
+    "Showing all %lld direct pairwise balances" : {
+
+    },
+    "Sign in with Apple" : {
+
+    },
+    "Sign Out" : {
+
+    },
+    "Sign Up" : {
+
+    },
+    "Simplify Group Debts" : {
+
+    },
+    "Single payer" : {
+
+    },
+    "Split bills effortlessly. Every feature free forever." : {
+
+    },
+    "Split Breakdown (%@)" : {
+
+    },
+    "Suggested Transfers" : {
+
+    },
+    "Tap roommate initials to assign each item" : {
+
+    },
+    "Tax / Tip / Discount" : {
+
+    },
+    "To" : {
+
+    },
+    "Total" : {
+
+    },
+    "Total Group Spend" : {
+
+    },
+    "Total: %@" : {
+
+    },
+    "Total: %@ of %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Total: %1$@ of %2$@"
+          }
+        }
+      }
+    },
+    "Type" : {
+
+    },
+    "Unbegrenzte Gruppen, Charts & Beleg-OCR — kostenlos." : {
+
+    },
+    "Unlimited groups, charts & receipt OCR — free." : {
+
+    },
+    "Unlock" : {
+
+    },
+    "Unlock with %@ to view your balances." : {
+
+    },
+    "With you and:" : {
+
+    },
+    "You are all settled up!" : {
+
+    },
+    "you are owed %@" : {
+
+    },
+    "you borrowed" : {
+
+    },
+    "you lent" : {
+
+    },
+    "you owe" : {
+
+    },
+    "you owe %@" : {
+
+    },
+    "You owe %@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "You owe %1$@ %2$@"
+          }
+        }
+      }
+    },
+    "You owe friends" : {
+
+    },
+    "You owe: %@" : {
+
+    },
+    "You paid %@" : {
+
+    },
+    "Your Total Share" : {
+
+    }
+  },
+  "version" : "1.0"
+}
