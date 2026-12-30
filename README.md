@@ -12,12 +12,17 @@ An iOS app to split expenses with friends and groups, built with SwiftUI.
 - Face ID app lock
 
 ## Screenshots
-<p float="left">
-  <img src="Screenshots/login.png" width="230"/>
-  <img src="Screenshots/groups.png" width="230"/>
-  <img src="Screenshots/add-expense.png" width="230"/>
-  <img src="Screenshots/settle-up.png" width="230"/>
-</p>
+| Login | Groups | Group Detail |
+|---|---|---|
+| <img src="Screenshots/01-login.png" width="250"/> | <img src="Screenshots/02-groups.png" width="250"/> | <img src="Screenshots/03-group-detail.png" width="250"/> |
+
+| Add Expense | Friends | Activity |
+|---|---|---|
+| <img src="Screenshots/04-add-expense.png" width="250"/> | <img src="Screenshots/05-friends.png" width="250"/> | <img src="Screenshots/06-activity.png" width="250"/> |
+
+| Analytics | Settle Up | Account |
+|---|---|---|
+| <img src="Screenshots/07-analytics.png" width="250"/> | <img src="Screenshots/08-settle-up.png" width="250"/> | <img src="Screenshots/09-account.png" width="250"/> |
 
 ## Run
 1. Open `FairSplit.xcodeproj` in Xcode
