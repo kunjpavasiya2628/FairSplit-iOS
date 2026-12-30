@@ -2,6 +2,8 @@
 
 An iOS app to split expenses with friends and groups, built with SwiftUI.
 
+**Status:** the app currently runs with demo data. The Supabase database schema is included, but the backend is not connected yet.
+
 ## Features
 - Groups & friends with balances
 - Add expenses with flexible splits
